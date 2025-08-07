@@ -60,7 +60,7 @@ public class AgentService {
     public Flux<ExternalAgent> fetchAgents(String destId) {
         return webClient.get()
                 .uri(uriBuilder -> uriBuilder
-                        .path("/tc/getListedAgents")
+                        .path("/getListedAgents")
                         .queryParam("dest_id", destId)
                         .build())
                 .header("Authorization", "Api-Key")
